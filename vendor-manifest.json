@@ -88,10 +88,6 @@
           "upstreamPath": "skills/productivity/grill-me/SKILL.md"
         },
         {
-          "name": "grilling",
-          "upstreamPath": "skills/productivity/grilling/SKILL.md"
-        },
-        {
           "name": "handoff",
           "upstreamPath": "skills/productivity/handoff/SKILL.md"
         },
