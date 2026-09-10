@@ -3,7 +3,8 @@ This repository contains skills vendored from third-party projects.
 ------------------------------------------------------------------------
 mattpocock/skills  —  https://github.com/mattpocock/skills
 License: MIT  (© 2026 Matt Pocock)
-Vendored under: skills/  (the 25 skills listed in vendor-manifest.json)
+Vendored under: skills/  (the 24 skills listed in vendor-manifest.json)
+Also adapted locally: skills/grilling/
 Full license text: skills/LICENSE-mattpocock
 Pinned commit & per-skill provenance: vendor-manifest.json
 ------------------------------------------------------------------------
@@ -11,6 +12,9 @@ dmmulroy/anti-slop  —  https://github.com/dmmulroy/anti-slop
 License: MIT  (© 2026 Dillon Mulroy)
 Vendored under: skills/install-anti-slop/
 Full license text: skills/LICENSE-dmmulroy-anti-slop
+Includes adapted ESLint Stylistic code (MIT; OpenJS Foundation and ESLint Stylistic):
+  skills/install-anti-slop/assets/anti-slop/vendor/eslint-stylistic/LICENSE
+  skills/install-anti-slop/assets/anti-slop/vendor/eslint-stylistic/UPSTREAM.md
 Pinned commit & skill provenance: vendor-manifest.json
 ------------------------------------------------------------------------
 dmmulroy/skills  —  https://github.com/dmmulroy/skills
