@@ -42,6 +42,13 @@ Full license text: skills/LICENSE-apollographql-skills
 Fork point: c288eb80629dd2309eed81f23d693f66a452d043
 ------------------------------------------------------------------------
 
+samber/cc-skills-golang  —  https://github.com/samber/cc-skills-golang
+License: MIT  (© 2026 Samuel Berthe)
+Vendored under: skills/  (the 46 golang-* skills listed in vendor-manifest.json)
+Full license text: skills/LICENSE-samber-cc-skills-golang
+Pinned commit & per-skill provenance: vendor-manifest.json
+------------------------------------------------------------------------
+
 Vendored skill files are copies of upstream and are not hand-edited here;
 see VENDORING.md. Our own original work in this repository is licensed under
 the terms in LICENSE.

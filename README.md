@@ -23,6 +23,7 @@ skills/                     # every skill lives here, one level deep (name = sla
   LICENSE-herdr              # upstream Apache-2.0 license, preserved for attribution
   LICENSE-cursor-plugins-pstack # upstream MIT license, preserved for attribution
   LICENSE-apollographql-skills  # upstream MIT license, preserved for attribution
+  LICENSE-samber-cc-skills-golang # upstream MIT license, preserved for attribution
 vendor-manifest.json        # provenance: upstream source, pinned commit, per-skill mapping
 VENDORING.md                # how to sync / update vendored skills — READ BEFORE re-syncing
 NOTICE                      # attribution
@@ -77,6 +78,12 @@ Vendored sources are pinned in `vendor-manifest.json`:
 - [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) (MIT): `unslop`
   from the pstack plugin.
 
+- [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) (MIT): all 46
+  `golang-*` skills, including their references, examples, templates, and evals. Start
+  with `/golang-how-to` for routing across Go language, architecture, testing,
+  performance, security, tooling, and library-specific guidance. The complete skill
+  list is recorded in `vendor-manifest.json`.
+
 ## Adapted skills
 
 - [apollographql/skills](https://github.com/apollographql/skills) (MIT):
@@ -95,12 +102,14 @@ Some of these (`triage`, `to-tickets`, `code-review`, `implement`) expect you to
 
 Vendored skills retain their upstream licenses — see `skills/LICENSE-mattpocock`,
 `skills/LICENSE-dmmulroy-anti-slop`, `skills/LICENSE-dmmulroy-skills`, `skills/LICENSE-herdr`,
-`skills/LICENSE-cursor-plugins-pstack`, and `skills/LICENSE-apollographql-skills`. Thanks to
+`skills/LICENSE-cursor-plugins-pstack`, `skills/LICENSE-apollographql-skills`, and
+`skills/LICENSE-samber-cc-skills-golang`. Thanks to
 Matt Pocock for the
 [skills](https://github.com/mattpocock/skills) collection, Dillon Mulroy for
 [anti-slop](https://github.com/dmmulroy/anti-slop) and the selected skills from
 [dmmulroy/skills](https://github.com/dmmulroy/skills), the Herdr contributors for
 [Herdr](https://github.com/herdrdev/herdr), Lauren Tan for pstack's
 [unslop](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) skill, and Apollo GraphQL for
-[rust-best-practices](https://github.com/apollographql/skills/tree/main/skills/rust-best-practices).
+[rust-best-practices](https://github.com/apollographql/skills/tree/main/skills/rust-best-practices),
+and Samuel Berthe for [cc-skills-golang](https://github.com/samber/cc-skills-golang).
 The vendoring workflow was also inspired by `dmmulroy/skills`.

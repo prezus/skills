@@ -36,6 +36,14 @@ updating it. `herdr --skill` may be used when the installed binary matches that 
 For `cursor/plugins`, we vendor only `pstack/skills/unslop/SKILL.md` and preserve the
 pstack plugin's MIT license as `skills/LICENSE-cursor-plugins-pstack`.
 
+For `samber/cc-skills-golang`, we vendor every `skills/*/SKILL.md` directory wholesale,
+including references, assets, and evals. Its Codex and Cursor plugin manifests point
+at `./skills/`; its Claude plugin manifest has no explicit `skills[]` list. Re-derive
+this vendor's set from `skills/*/SKILL.md` instead of Matt's manifest command below.
+Preserve the MIT license as `skills/LICENSE-samber-cc-skills-golang`. Do not copy
+root-level plugin metadata, Cursor rules, publishing scripts, or GitHub workflows;
+bundled skill assets remain templates, not installed project configuration.
+
 `vendor-manifest.json` is the source of truth for exactly which skills we carry and where
 each came from upstream.
 
