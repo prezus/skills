@@ -44,6 +44,10 @@ Preserve the MIT license as `skills/LICENSE-samber-cc-skills-golang`. Do not cop
 root-level plugin metadata, Cursor rules, publishing scripts, or GitHub workflows;
 bundled skill assets remain templates, not installed project configuration.
 
+For `elithrar/dotfiles`, we vendor only `.agents/skills/wow-addon-development/`
+wholesale, including its references and Codex metadata. Preserve the root MIT license
+as `skills/LICENSE-elithrar-dotfiles`; do not copy unrelated dotfiles or skills.
+
 `vendor-manifest.json` is the source of truth for exactly which skills we carry and where
 each came from upstream.
 

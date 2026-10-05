@@ -24,6 +24,7 @@ skills/                     # every skill lives here, one level deep (name = sla
   LICENSE-cursor-plugins-pstack # upstream MIT license, preserved for attribution
   LICENSE-apollographql-skills  # upstream MIT license, preserved for attribution
   LICENSE-samber-cc-skills-golang # upstream MIT license, preserved for attribution
+  LICENSE-elithrar-dotfiles   # upstream MIT license, preserved for attribution
 vendor-manifest.json        # provenance: upstream source, pinned commit, per-skill mapping
 VENDORING.md                # how to sync / update vendored skills — READ BEFORE re-syncing
 NOTICE                      # attribution
@@ -84,6 +85,10 @@ Vendored sources are pinned in `vendor-manifest.json`:
   performance, security, tooling, and library-specific guidance. The complete skill
   list is recorded in `vendor-manifest.json`.
 
+- [elithrar/dotfiles](https://github.com/elithrar/dotfiles) (MIT):
+  `wow-addon-development`, including its client, packaging, UI, persistence,
+  performance, layout, and validation references and Codex metadata.
+
 ## Adapted skills
 
 - [apollographql/skills](https://github.com/apollographql/skills) (MIT):
@@ -103,7 +108,7 @@ Some of these (`triage`, `to-tickets`, `code-review`, `implement`) expect you to
 Vendored skills retain their upstream licenses — see `skills/LICENSE-mattpocock`,
 `skills/LICENSE-dmmulroy-anti-slop`, `skills/LICENSE-dmmulroy-skills`, `skills/LICENSE-herdr`,
 `skills/LICENSE-cursor-plugins-pstack`, `skills/LICENSE-apollographql-skills`, and
-`skills/LICENSE-samber-cc-skills-golang`. Thanks to
+`skills/LICENSE-samber-cc-skills-golang`, and `skills/LICENSE-elithrar-dotfiles`. Thanks to
 Matt Pocock for the
 [skills](https://github.com/mattpocock/skills) collection, Dillon Mulroy for
 [anti-slop](https://github.com/dmmulroy/anti-slop) and the selected skills from
@@ -111,5 +116,7 @@ Matt Pocock for the
 [Herdr](https://github.com/herdrdev/herdr), Lauren Tan for pstack's
 [unslop](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) skill, and Apollo GraphQL for
 [rust-best-practices](https://github.com/apollographql/skills/tree/main/skills/rust-best-practices),
-and Samuel Berthe for [cc-skills-golang](https://github.com/samber/cc-skills-golang).
+Samuel Berthe for [cc-skills-golang](https://github.com/samber/cc-skills-golang),
+and Matt Silverlock for
+[wow-addon-development](https://github.com/elithrar/dotfiles/tree/main/.agents/skills/wow-addon-development).
 The vendoring workflow was also inspired by `dmmulroy/skills`.

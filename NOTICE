@@ -49,6 +49,13 @@ Full license text: skills/LICENSE-samber-cc-skills-golang
 Pinned commit & per-skill provenance: vendor-manifest.json
 ------------------------------------------------------------------------
 
+elithrar/dotfiles  —  https://github.com/elithrar/dotfiles
+License: MIT  (© 2014 Matt Silverlock)
+Vendored under: skills/wow-addon-development/
+Full license text: skills/LICENSE-elithrar-dotfiles
+Pinned commit & skill provenance: vendor-manifest.json
+------------------------------------------------------------------------
+
 Vendored skill files are copies of upstream and are not hand-edited here;
 see VENDORING.md. Our own original work in this repository is licensed under
 the terms in LICENSE.

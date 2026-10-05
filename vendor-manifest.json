@@ -174,6 +174,21 @@
       ]
     },
     {
+      "source": "elithrar/dotfiles",
+      "sourceUrl": "https://github.com/elithrar/dotfiles.git",
+      "license": "MIT",
+      "pinnedCommit": "4b38887ec969bbc1c97c1434732fac97ea7ff0dd",
+      "pinnedRef": "main",
+      "vendoredOn": "2026-10-05",
+      "upstreamPrefix": ".agents/skills/",
+      "skills": [
+        {
+          "name": "wow-addon-development",
+          "upstreamPath": ".agents/skills/wow-addon-development/SKILL.md"
+        }
+      ]
+    },
+    {
       "source": "samber/cc-skills-golang",
       "sourceUrl": "https://github.com/samber/cc-skills-golang.git",
       "license": "MIT",
