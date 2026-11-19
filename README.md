@@ -52,13 +52,13 @@ agents read**, so this two-symlink fan-out is the minimum that covers all five.
 
 Vendored sources are pinned in `vendor-manifest.json`:
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT): 24 skills from Matt's
-  Claude Code plugin (`engineering` + `productivity`). `grilling` was adopted and is now
-  maintained locally.
+- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT): 23 skills from Matt's
+  Claude Code plugin (`engineering` + `productivity`). `grilling` and `research` were
+  adopted and are now maintained locally.
 
 **Engineering:** `ask-matt` · `code-review` · `codebase-design` · `diagnosing-bugs` ·
 `domain-modeling` · `grill-with-docs` · `implement` · `improve-codebase-architecture` ·
-`prototype` · `research` · `resolving-merge-conflicts` · `setup-matt-pocock-skills` ·
+`prototype` · `resolving-merge-conflicts` · `setup-matt-pocock-skills` ·
 `tdd` · `to-spec` · `to-tickets` · `triage` · `wayfinder` · `wizard`
 
 **Productivity:** `grill-me` · `handoff` · `teach` · `to-questionnaire` · `wait-what` ·
@@ -108,6 +108,10 @@ Rex has an open request for a custom install path
 ships, point it outside this repo and remove the ignore entry.
 
 ## Adapted skills
+
+- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT): `research`, adopted
+  from commit `3cca18b`. Our version discusses findings in chat and writes repo files only
+  when the user asks. Upstream's version writes a Markdown file to the repo.
 
 - [apollographql/skills](https://github.com/apollographql/skills) (MIT):
   `rust-best-practices`, pinned from commit `c288eb8`. It is maintained locally so its

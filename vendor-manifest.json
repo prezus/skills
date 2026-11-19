@@ -60,10 +60,6 @@
           "upstreamPath": "skills/engineering/prototype/SKILL.md"
         },
         {
-          "name": "research",
-          "upstreamPath": "skills/engineering/research/SKILL.md"
-        },
-        {
           "name": "domain-modeling",
           "upstreamPath": "skills/engineering/domain-modeling/SKILL.md"
         },

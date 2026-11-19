@@ -1,12 +1,10 @@
 ---
 name: research
-description: Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.
+description: Investigate research questions against primary sources. Use when the user wants a topic researched or docs/API facts checked; discuss findings in chat by default, without creating repo files.
 ---
 
-Spin up a **background agent** to do the research, so you keep working while it reads.
+> Adopted from `mattpocock/skills` at `3cca18b368ae95cdbdebbff572ccafa662551015`; maintained locally from this point.
 
-Its job:
+Investigate against **primary sources** (official docs, source code, specs, first-party APIs). Follow each substantive claim back to the source that owns it; cite sources in the reply.
 
-1. Investigate the question against **primary sources** (official docs, source code, specs, first-party APIs), not a secondary write-up of them. Follow every claim back to the source that owns it.
-2. Write the findings to a single Markdown file, citing each claim's source.
-3. Save it where the repo already keeps such notes; match the existing convention, and if there is none, put it somewhere sensible and say where.
+Discuss findings and options **in chat by default**. Research, open questions, and proposed options are not repo decisions. Record a decision in the repo only when the user explicitly asks to record it and confirms the choice and an action to take. If they request a research deliverable as a file, clarify its intended location and purpose before writing. Use a background agent when one is available and useful; otherwise research directly.
