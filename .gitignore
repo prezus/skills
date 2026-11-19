@@ -3,9 +3,6 @@
 repos/
 *.tmp/
 
-# Preserve vendored reference docs even when global ignores match coverage.*.
-!skills/golang-testing/references/coverage.md
-
 # ─── Node / tooling ─────────────────────────────────────────────────
 node_modules/
 .npm/

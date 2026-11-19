@@ -29,24 +29,8 @@ Matt-specific.
 For `dmmulroy/skills`, we vendor only the selected root-level `bro` and
 `coding-standards` skills.
 
-For `herdrdev/herdr`, we vendor the single release-matched `skills/herdr/SKILL.md` file.
-Pin a Herdr release tag and resolved commit, and refresh `skills/LICENSE-herdr` when
-updating it. `herdr --skill` may be used when the installed binary matches that release.
-
 For `cursor/plugins`, we vendor only `pstack/skills/unslop/SKILL.md` and preserve the
 pstack plugin's MIT license as `skills/LICENSE-cursor-plugins-pstack`.
-
-For `samber/cc-skills-golang`, we vendor every `skills/*/SKILL.md` directory wholesale,
-including references, assets, and evals. Its Codex and Cursor plugin manifests point
-at `./skills/`; its Claude plugin manifest has no explicit `skills[]` list. Re-derive
-this vendor's set from `skills/*/SKILL.md` instead of Matt's manifest command below.
-Preserve the MIT license as `skills/LICENSE-samber-cc-skills-golang`. Do not copy
-root-level plugin metadata, Cursor rules, publishing scripts, or GitHub workflows;
-bundled skill assets remain templates, not installed project configuration.
-
-For `elithrar/dotfiles`, we vendor only `.agents/skills/wow-addon-development/`
-wholesale, including its references and Codex metadata. Preserve the root MIT license
-as `skills/LICENSE-elithrar-dotfiles`; do not copy unrelated dotfiles or skills.
 
 `vendor-manifest.json` is the source of truth for exactly which skills we carry and where
 each came from upstream.

@@ -23,12 +23,6 @@ Vendored under: skills/bro/ and skills/coding-standards/
 Full license text: skills/LICENSE-dmmulroy-skills
 Pinned commit & per-skill provenance: vendor-manifest.json
 ------------------------------------------------------------------------
-herdrdev/herdr  —  https://github.com/herdrdev/herdr
-License: Apache-2.0
-Vendored under: skills/herdr/
-Full license text: skills/LICENSE-herdr
-Pinned commit & skill provenance: vendor-manifest.json
-------------------------------------------------------------------------
 cursor/plugins (pstack)  —  https://github.com/cursor/plugins/tree/main/pstack
 License: MIT  (© 2026 Lauren Tan)
 Vendored under: skills/unslop/
@@ -40,20 +34,6 @@ License: MIT  (© 2024 Apollo Graph, Inc.)
 Adapted under: skills/rust-best-practices/
 Full license text: skills/LICENSE-apollographql-skills
 Fork point: c288eb80629dd2309eed81f23d693f66a452d043
-------------------------------------------------------------------------
-
-samber/cc-skills-golang  —  https://github.com/samber/cc-skills-golang
-License: MIT  (© 2026 Samuel Berthe)
-Vendored under: skills/  (the 46 golang-* skills listed in vendor-manifest.json)
-Full license text: skills/LICENSE-samber-cc-skills-golang
-Pinned commit & per-skill provenance: vendor-manifest.json
-------------------------------------------------------------------------
-
-elithrar/dotfiles  —  https://github.com/elithrar/dotfiles
-License: MIT  (© 2014 Matt Silverlock)
-Vendored under: skills/wow-addon-development/
-Full license text: skills/LICENSE-elithrar-dotfiles
-Pinned commit & skill provenance: vendor-manifest.json
 ------------------------------------------------------------------------
 
 Vendored skill files are copies of upstream and are not hand-edited here;
