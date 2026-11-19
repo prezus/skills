@@ -162,9 +162,9 @@
       "source": "cursor/plugins",
       "sourceUrl": "https://github.com/cursor/plugins.git",
       "license": "MIT",
-      "pinnedCommit": "7366ac128bdf95f45e6734f412b49a4031800169",
+      "pinnedCommit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
       "pinnedRef": "main",
-      "vendoredOn": "2026-09-10",
+      "vendoredOn": "2026-11-19",
       "upstreamPrefix": "pstack/skills/",
       "skills": [
         {
