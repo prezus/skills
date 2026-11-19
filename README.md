@@ -25,6 +25,7 @@ skills/                     # every skill lives here, one level deep (name = sla
 vendor-manifest.json        # provenance: upstream source, pinned commit, per-skill mapping
 VENDORING.md                # how to sync / update vendored skills — READ BEFORE re-syncing
 SKILL-INDEX.md              # upstream skills we don't carry; reference only, never installed
+tool-skills.lock            # hashes of tool-managed skills; checked by scripts/check-tool-skills.sh
 NOTICE                      # attribution
 LICENSE                     # MIT (our own work)
 ```
@@ -88,6 +89,14 @@ not be edited or committed.
   The guide comes from the installed Rex CLI, so upgrading Rex updates it. Setup also
   installs a session-start hook in `~/.claude/settings.json` and `~/.codex/hooks.json`.
   Run `rex skill setup` on every machine, because the hook does not live in this repo.
+- `skills/plannotator-*` comes from [Plannotator](https://docs.plannotator.ai/open-source/start/skills).
+  The standard installer (`curl -fsSL https://plannotator.ai/install.sh | bash`) copies the
+  core skills `plannotator-review`, `plannotator-annotate` and `plannotator-last` into
+  `~/.claude/skills` and `~/.agents/skills`, which both resolve here. Unlike Rex, these are
+  full copies, so they change only when the installer runs again. They stay user-started
+  unless the installer gets `--model-invocable`. Extra skills (`plannotator-compound`,
+  `plannotator-setup-goal`, `plannotator-visual-explainer`) are installed only through
+  `npx skills add … --global`. Pass `--no-extras` to the installer to stop it offering them.
 - `skills/synced/` holds Anthropic skills that Claude Code syncs from the claude.ai account.
 
 The Rex setup was last verified on 2026-11-19: `rex skill status` reported every skill
@@ -106,6 +115,19 @@ after a Rex upgrade. These changes would be a problem:
 Rex has an open request for a custom install path
 ([Discord](https://discord.com/channels/1546797889009881158/1570878123812192276)). If that
 ships, point it outside this repo and remove the ignore entry.
+
+### Updating and checking tool-managed skills
+
+- **Rex:** upgrading Rex updates the guide, because the stub reads it from the CLI. Run
+  `rex skill setup` when `rex skill status` reports anything other than `current`.
+- **Plannotator:** rerun the installer. That also updates the binary and hooks, and the
+  Claude Code plugin if it is installed.
+
+Git does not show these changes, so run `scripts/check-tool-skills.sh` after upgrading
+either tool. It runs `rex skill status`, compares the tool-managed files against
+`tool-skills.lock`, and lists skill folders that are neither tracked nor ignored, such as
+a new Plannotator core skill or an extra installed with `--global`. Review what changed,
+then run `scripts/check-tool-skills.sh --update` and commit the lock.
 
 ## Adapted skills
 
