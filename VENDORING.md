@@ -9,7 +9,8 @@ are recorded in `vendor-manifest.json`; the process below generalizes to any sou
    so the repo is self-contained, works offline, and works with any agent. We are not a
    plugin subscriber.
 2. **Never hand-edit a vendored skill.** Local edits are silently destroyed on the next
-   sync. If you need a change, either (a) contribute it upstream and re-sync, or
+   sync. The one exception is frontmatter keys recorded as `frontmatterOverrides` in
+   `vendor-manifest.json`, which every sync reapplies. If you need a change, either (a) contribute it upstream and re-sync, or
    (b) *adopt* the skill (see [Adopting a skill](#adopting-a-skill)).
 3. **Every sync is deliberate and reviewed.** We pin an exact upstream commit in
    `vendor-manifest.json` and only move it when we've read the diff.
@@ -62,6 +63,10 @@ each came from upstream.
      **unless we've adopted it** (then leave it and mark it adopted).
    - **Renamed** upstream → treat as remove + add; the slash command changes with the
      directory name, so grep the repo/docs for the old name.
+4a. **Reapply frontmatter overrides.** A skill entry in `vendor-manifest.json` can have
+   `frontmatterOverrides`, for example `{"disable-model-invocation": true}` to keep a skill
+   manual-only. Set those keys in the fresh `SKILL.md` frontmatter after copying. Overrides
+   apply only to frontmatter. To change a skill's body, adopt it.
 5. **Review the diff.** `git diff --stat` then read `git diff`. Vendored churn is expected;
    what you're checking for is (a) anything that touches an adopted skill, (b) new
    `scripts/` that run commands, (c) new config dependencies (e.g. a skill that now needs

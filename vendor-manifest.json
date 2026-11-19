@@ -120,7 +120,10 @@
       "skills": [
         {
           "name": "install-anti-slop",
-          "upstreamPath": "skills/install-anti-slop/SKILL.md"
+          "upstreamPath": "skills/install-anti-slop/SKILL.md",
+          "frontmatterOverrides": {
+            "disable-model-invocation": true
+          }
         }
       ]
     },
@@ -139,7 +142,10 @@
         },
         {
           "name": "coding-standards",
-          "upstreamPath": "coding-standards/SKILL.md"
+          "upstreamPath": "coding-standards/SKILL.md",
+          "frontmatterOverrides": {
+            "disable-model-invocation": true
+          }
         }
       ]
     },
