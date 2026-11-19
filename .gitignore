@@ -3,6 +3,13 @@
 repos/
 *.tmp/
 
+# Account-synced Anthropic skills written by Claude Code via the ~/.claude/skills symlink.
+skills/synced/
+
+# Rex's agent skill stub, written by `rex skill setup` through the same symlinks.
+# Documented in README.md under "Tool-managed skills". Check it with `rex skill status`.
+skills/rex/
+
 # ─── Node / tooling ─────────────────────────────────────────────────
 node_modules/
 .npm/

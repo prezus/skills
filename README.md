@@ -73,6 +73,40 @@ Vendored sources are pinned in `vendor-manifest.json`:
 - [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) (MIT): `unslop`
   from the pstack plugin.
 
+## Tool-managed skills
+
+Some tools install skills into each agent's default skill directory. Our symlinks send
+those writes into `skills/`. The tool owns these files, so they are gitignored and must
+not be edited or committed.
+
+- `skills/rex/` comes from [Rex](https://www.superlogical.com/rex/docs/automate/agent-skill).
+  The installer runs from `rex skill setup`, from the Mac app's **Install Rex for Agents**
+  command, or from Settings → Integrations → Coding Agents. Rex writes `SKILL.md` to
+  `~/.claude/skills/rex` and `~/.agents/skills/rex`, which both resolve here. Pi gets a
+  second copy at `~/.pi/agent/skills/rex`, outside this repo. The file is a short stub
+  (frontmatter `metadata.rex-stub`) that tells the agent to run `rex __internal skill`.
+  The guide comes from the installed Rex CLI, so upgrading Rex updates it. Setup also
+  installs a session-start hook in `~/.claude/settings.json` and `~/.codex/hooks.json`.
+  Run `rex skill setup` on every machine, because the hook does not live in this repo.
+- `skills/synced/` holds Anthropic skills that Claude Code syncs from the claude.ai account.
+
+The Rex setup was last verified on 2026-11-19: `rex skill status` reported every skill
+and hook as `current`, and `SKILL.md` was the 579-byte `rex-stub: "2"` file. Recheck
+after a Rex upgrade. These changes would be a problem:
+
+- **The skill moves to another directory name.** It would no longer be ignored and
+  would appear as untracked here. Ignore the new name and update this section.
+- **The stub turns into the full guide, or gains `references/` or `scripts/`.** The
+  gitignore would hide real content. Read it before trusting it.
+- **Rex writes into another agent directory we symlink.** Check `rex skill status` for
+  new paths.
+- **`rex skill status` reports `outdated` or `foreign`.** Someone edited the file or an
+  older Rex left it. Rerun `rex skill setup` and do not use `--force` blindly.
+
+Rex has an open request for a custom install path
+([Discord](https://discord.com/channels/1546797889009881158/1570878123812192276)). If that
+ships, point it outside this repo and remove the ignore entry.
+
 ## Adapted skills
 
 - [apollographql/skills](https://github.com/apollographql/skills) (MIT):
