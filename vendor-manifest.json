@@ -113,9 +113,9 @@
       "source": "dmmulroy/anti-slop",
       "sourceUrl": "https://github.com/dmmulroy/anti-slop.git",
       "license": "MIT",
-      "pinnedCommit": "065e52dc69d7876cd5c0eefedeec638be9264bee",
+      "pinnedCommit": "13909c9e07590f5a85d93c62712259fe14a883f7",
       "pinnedRef": "main",
-      "vendoredOn": "2026-09-10",
+      "vendoredOn": "2026-11-19",
       "upstreamPrefix": "skills/",
       "skills": [
         {
