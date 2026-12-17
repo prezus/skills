@@ -138,7 +138,8 @@ then run `scripts/check-tool-skills.sh --update` and commit the lock.
   when the user asks. Upstream's version writes a Markdown file to the repo.
 
 - [apollographql/skills](https://github.com/apollographql/skills) (MIT):
-  `rust-best-practices`, pinned from commit `c288eb8`. It is maintained locally so its
+  `rust-best-practices`, adopted from commit `c288eb8`, with `references/` refreshed from
+  `7bb6475` on 2026-12-17. It is maintained locally so its
   manual-only invocation policy survives upstream syncs. Run it as `/rust-best-practices`.
 
 > **Do not hand-edit vendored skills.** They are re-synced from upstream. To change one,

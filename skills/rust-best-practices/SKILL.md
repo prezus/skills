@@ -6,13 +6,13 @@ license: MIT
 compatibility: Rust 1.96+, Cargo
 metadata:
   author: apollographql
-  version: "1.1.1"
+  version: "1.1.2"
 allowed-tools: Bash(cargo:*) Bash(rustc:*) Bash(rustfmt:*) Bash(clippy:*) Read Write Edit Glob Grep
 ---
 
 # Rust Best Practices
 
-> Adopted from `apollographql/skills` at `c288eb80629dd2309eed81f23d693f66a452d043`; maintained locally from this point.
+> Adopted from `apollographql/skills` at `c288eb80629dd2309eed81f23d693f66a452d043`; maintained locally from this point. `references/` refreshed from `7bb6475737811c4e20d6cee177d582b091ad44e0` on 2026-12-17.
 
 Apply these guidelines when writing or reviewing Rust code. Based on Apollo GraphQL's [Rust Best Practices Handbook](https://github.com/apollographql/rust-best-practices).
 
