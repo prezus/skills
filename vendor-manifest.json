@@ -6,9 +6,9 @@
       "source": "mattpocock/skills",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "license": "MIT",
-      "pinnedCommit": "3cca18b368ae95cdbdebbff572ccafa662551015",
+      "pinnedCommit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "pinnedRef": "main",
-      "vendoredOn": "2026-09-10",
+      "vendoredOn": "2026-12-17",
       "upstreamPrefix": "skills/",
       "skills": [
         {
@@ -56,6 +56,10 @@
           "upstreamPath": "skills/engineering/implement/SKILL.md"
         },
         {
+          "name": "implement-spec",
+          "upstreamPath": "skills/engineering/implement-spec/SKILL.md"
+        },
+        {
           "name": "prototype",
           "upstreamPath": "skills/engineering/prototype/SKILL.md"
         },
@@ -72,8 +76,15 @@
           "upstreamPath": "skills/engineering/code-review/SKILL.md"
         },
         {
-          "name": "resolving-merge-conflicts",
-          "upstreamPath": "skills/engineering/resolving-merge-conflicts/SKILL.md"
+          "name": "pr",
+          "upstreamPath": "skills/engineering/pr/SKILL.md",
+          "frontmatterOverrides": {
+            "disable-model-invocation": true
+          }
+        },
+        {
+          "name": "retro",
+          "upstreamPath": "skills/engineering/retro/SKILL.md"
         },
         {
           "name": "wizard",

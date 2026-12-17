@@ -53,14 +53,16 @@ agents read**, so this two-symlink fan-out is the minimum that covers all five.
 
 Vendored sources are pinned in `vendor-manifest.json`:
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT): 23 skills from Matt's
+- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT): 25 skills from Matt's
   Claude Code plugin (`engineering` + `productivity`). `grilling` and `research` were
-  adopted and are now maintained locally.
+  adopted and are now maintained locally. `pr` is kept manual-only through
+  `frontmatterOverrides`; upstream lets the agent use it for every PR body.
 
 **Engineering:** `ask-matt` · `code-review` · `codebase-design` · `diagnosing-bugs` ·
-`domain-modeling` · `grill-with-docs` · `implement` · `improve-codebase-architecture` ·
-`prototype` · `resolving-merge-conflicts` · `setup-matt-pocock-skills` ·
-`tdd` · `to-spec` · `to-tickets` · `triage` · `wayfinder` · `wizard`
+`domain-modeling` · `grill-with-docs` · `implement` · `implement-spec` ·
+`improve-codebase-architecture` · `pr` · `prototype` · `retro` ·
+`setup-matt-pocock-skills` · `tdd` · `to-spec` · `to-tickets` · `triage` ·
+`wayfinder` · `wizard`
 
 **Productivity:** `grill-me` · `handoff` · `teach` · `to-questionnaire` · `wait-what` ·
 `writing-for-agents`

@@ -23,7 +23,8 @@ are recorded in `vendor-manifest.json`; the process below generalizes to any sou
 
 For `mattpocock/skills`, the set is defined by the upstream plugin manifest
 (`.claude-plugin/plugin.json` → `skills[]`), which is Matt's curated, shipped list —
-currently 25 skills (`engineering` + `productivity`). We deliberately **exclude**
+currently 27 skills (`engineering` + `productivity`), of which we vendor 25 and
+maintain `grilling` and `research` locally. We deliberately **exclude**
 `in-progress/`, `deprecated/`, `personal/`, and `misc/` — they're experimental or
 Matt-specific.
 
