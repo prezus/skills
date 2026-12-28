@@ -5,7 +5,13 @@ description: Create, list, remove or convert git worktrees in the one-folder-per
 
 # Git worktrees
 
-Every repository is one folder. The repository itself is in `.bare/`; each branch you
+Work that changes files gets its own worktree, so agents never share a checkout. Create
+it with `git wt add` before the first edit. It works in every repository:
+
+- `.bare` layout (below): `<repo>/<branch>/`
+- ordinary clone: `../worktrees/<repo>/<branch>/`, beside the repository
+
+In the `.bare` layout, every repository is one folder. The repository itself is in `.bare/`; each branch you
 work on is a sibling folder named after the branch (`/` becomes `-`):
 
 ```text
@@ -16,7 +22,8 @@ work on is a sibling folder named after the branch (`/` becomes `-`):
   fix-login/  # worktree for fix/login
 ```
 
-Never put a worktree in `/tmp` or inside another checkout. Run builds, tests and
+Never run `git worktree add` yourself (a guard refuses it), and never put a worktree in
+`/tmp` or inside another checkout. Run builds, tests and
 editors from a branch folder, not from `<repo>/`.
 
 All operations go through `git wt` (`~/.local/bin/git-wt`, from the dotfiles repo).
@@ -24,9 +31,9 @@ All operations go through `git wt` (`~/.local/bin/git-wt`, from the dotfiles rep
 
 ## Recognise the layout
 
-`git wt root` prints `<repo>` from anywhere inside it, and fails with
-"not a .bare layout" in an ordinary clone. In an ordinary clone, use plain
-`git worktree` or ask before converting it.
+`git wt root` prints the repository folder from anywhere inside it, and `git wt trees`
+the folder its worktrees go in. They are the same in the `.bare` layout. An ordinary
+clone needs no conversion.
 
 ## Start work on a branch
 
@@ -36,6 +43,9 @@ cd "$(git wt add <branch> [base])"
 
 `git wt add` fetches, then reuses a local branch, tracks `origin/<branch>`, or creates
 the branch from `[base]` (default: origin's default branch). It prints the new folder.
+Your session's own directory does not change, so `cd` there in each command and use full
+paths with file tools. Uncommitted changes in the original checkout are not in the new one;
+if the task depends on them, ask.
 Install dependencies in the new folder: `node_modules`, `.env` and build output are
 per worktree.
 
@@ -50,7 +60,7 @@ Checks out `origin/<branch>` detached, so no local branch is created. Remove it 
 
 ## Finish a branch
 
-1. Check nothing is left: `git -C <repo>/<dir> status --short --branch`. Commit, push or
+1. Check nothing is left: `git -C <folder> status --short --branch`. Commit, push or
    ask; never discard someone's changes.
 2. `git wt remove <dir>`. It refuses while the folder has modified or untracked files;
    do not add `--force`.
