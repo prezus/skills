@@ -25,7 +25,6 @@ skills/                     # every skill lives here, one level deep (name = sla
 vendor-manifest.json        # provenance: upstream source, pinned commit, per-skill mapping
 VENDORING.md                # how to sync / update vendored skills — READ BEFORE re-syncing
 SKILL-INDEX.md              # upstream skills we don't carry; reference only, never installed
-tool-skills.lock            # hashes of tool-managed skills; checked by scripts/check-tool-skills.sh
 NOTICE                      # attribution
 LICENSE                     # MIT (our own work)
 ```
@@ -114,18 +113,12 @@ Rex has an open request for a custom install path
 ([Discord](https://discord.com/channels/1546797889009881158/1570878123812192276)). If that
 ships, point it outside this repo and remove the ignore entry.
 
-### Updating and checking tool-managed skills
+### Updating tool-managed skills
 
 - **Rex:** upgrading Rex updates the guide, because the stub reads it from the CLI. Run
   `rex skill setup` when `rex skill status` reports anything other than `current`.
 - **Plannotator:** rerun the installer. That also updates the binary and hooks, and the
   Claude Code plugin if it is installed.
-
-Git does not show these changes, so run `scripts/check-tool-skills.sh` after upgrading
-either tool. It runs `rex skill status`, compares the tool-managed files against
-`tool-skills.lock`, and lists skill folders that are neither tracked nor ignored, such as
-a new Plannotator core skill or an extra installed with `--global`. Review what changed,
-then run `scripts/check-tool-skills.sh --update` and commit the lock.
 
 ## Adapted skills
 
