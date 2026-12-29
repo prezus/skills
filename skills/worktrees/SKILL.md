@@ -5,13 +5,11 @@ description: Create, list, remove or convert git worktrees in the one-folder-per
 
 # Git worktrees
 
-Work that changes files gets its own worktree, so agents never share a checkout. Create
-it with `git wt add` before the first edit. It works in every repository:
+In a `.bare` repository, work that changes files gets its own worktree, so agents never
+share a checkout. Create it with `git wt add` before the first edit. In an ordinary clone
+`git wt add` refuses: work in the checkout, or ask the user whether to convert it (below).
 
-- `.bare` layout (below): `<repo>/<branch>/`
-- ordinary clone: `../worktrees/<repo>/<branch>/`, beside the repository
-
-In the `.bare` layout, every repository is one folder. The repository itself is in `.bare/`; each branch you
+Every repository is one folder. The repository itself is in `.bare/`; each branch you
 work on is a sibling folder named after the branch (`/` becomes `-`):
 
 ```text
@@ -23,7 +21,7 @@ work on is a sibling folder named after the branch (`/` becomes `-`):
 ```
 
 Never run `git worktree add` yourself (a guard refuses it), and never put a worktree in
-`/tmp` or inside another checkout. Run builds, tests and
+`/tmp` or anywhere else outside `<repo>/`. Run builds, tests and
 editors from a branch folder, not from `<repo>/`.
 
 All operations go through `git wt` (`~/.local/bin/git-wt`, from the dotfiles repo).
@@ -31,9 +29,8 @@ All operations go through `git wt` (`~/.local/bin/git-wt`, from the dotfiles rep
 
 ## Recognise the layout
 
-`git wt root` prints the repository folder from anywhere inside it, and `git wt trees`
-the folder its worktrees go in. They are the same in the `.bare` layout. An ordinary
-clone needs no conversion.
+`git wt root` prints the repository folder from anywhere inside it, and fails in an
+ordinary clone.
 
 ## Start work on a branch
 
