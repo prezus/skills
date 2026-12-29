@@ -53,19 +53,15 @@ agents read**, so this two-symlink fan-out is the minimum that covers all five.
 
 Vendored sources are pinned in `vendor-manifest.json`:
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT): 25 skills from Matt's
+- [mattpocock/skills](https://github.com/mattpocock/skills) (MIT): 9 skills chosen from Matt's
   Claude Code plugin (`engineering` + `productivity`). `grilling` and `research` were
-  adopted and are now maintained locally. `pr` is kept manual-only through
-  `frontmatterOverrides`; upstream lets the agent use it for every PR body.
+  adopted and are now maintained locally. Skills we dropped are listed in
+  [SKILL-INDEX.md](./SKILL-INDEX.md).
 
-**Engineering:** `ask-matt` · `code-review` · `codebase-design` · `diagnosing-bugs` ·
-`domain-modeling` · `grill-with-docs` · `implement` · `implement-spec` ·
-`improve-codebase-architecture` · `pr` · `prototype` · `retro` ·
-`setup-matt-pocock-skills` · `tdd` · `to-spec` · `to-tickets` · `triage` ·
-`wayfinder` · `wizard`
+**Engineering:** `code-review` · `codebase-design` · `diagnosing-bugs` ·
+`domain-modeling` · `prototype` · `tdd` · `wizard`
 
-**Productivity:** `grill-me` · `handoff` · `teach` · `to-questionnaire` · `wait-what` ·
-`writing-for-agents`
+**Productivity:** `handoff` · `writing-for-agents`
 
 - [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) (MIT):
   `install-anti-slop`, including its bundled Oxlint plugin and installer.
@@ -146,9 +142,10 @@ then run `scripts/check-tool-skills.sh --update` and commit the lock.
 > either adopt it (move it out of the vendored set and record that in `vendor-manifest.json`)
 > or contribute the change upstream. See [VENDORING.md](./VENDORING.md).
 
-Some of these (`triage`, `to-tickets`, `code-review`, `implement`) expect you to have run
-`/setup-matt-pocock-skills` first, which writes an issue-tracker + labels config into
-`docs/agents/` of the *target* project.
+`code-review` looks for an issue-tracker description in the *target* project, usually
+`docs/agents/issue-tracker.md`. If it's missing, the skill says to run
+`/setup-matt-pocock-skills`, which we dropped. Write that file by hand or name the spec
+in the request instead.
 
 ## Credits
 

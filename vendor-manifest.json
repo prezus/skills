@@ -12,52 +12,12 @@
       "upstreamPrefix": "skills/",
       "skills": [
         {
-          "name": "ask-matt",
-          "upstreamPath": "skills/engineering/ask-matt/SKILL.md"
-        },
-        {
           "name": "diagnosing-bugs",
           "upstreamPath": "skills/engineering/diagnosing-bugs/SKILL.md"
         },
         {
-          "name": "grill-with-docs",
-          "upstreamPath": "skills/engineering/grill-with-docs/SKILL.md"
-        },
-        {
-          "name": "triage",
-          "upstreamPath": "skills/engineering/triage/SKILL.md"
-        },
-        {
-          "name": "improve-codebase-architecture",
-          "upstreamPath": "skills/engineering/improve-codebase-architecture/SKILL.md"
-        },
-        {
-          "name": "setup-matt-pocock-skills",
-          "upstreamPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md"
-        },
-        {
           "name": "tdd",
           "upstreamPath": "skills/engineering/tdd/SKILL.md"
-        },
-        {
-          "name": "to-spec",
-          "upstreamPath": "skills/engineering/to-spec/SKILL.md"
-        },
-        {
-          "name": "to-tickets",
-          "upstreamPath": "skills/engineering/to-tickets/SKILL.md"
-        },
-        {
-          "name": "wayfinder",
-          "upstreamPath": "skills/engineering/wayfinder/SKILL.md"
-        },
-        {
-          "name": "implement",
-          "upstreamPath": "skills/engineering/implement/SKILL.md"
-        },
-        {
-          "name": "implement-spec",
-          "upstreamPath": "skills/engineering/implement-spec/SKILL.md"
         },
         {
           "name": "prototype",
@@ -76,39 +36,12 @@
           "upstreamPath": "skills/engineering/code-review/SKILL.md"
         },
         {
-          "name": "pr",
-          "upstreamPath": "skills/engineering/pr/SKILL.md",
-          "frontmatterOverrides": {
-            "disable-model-invocation": true
-          }
-        },
-        {
-          "name": "retro",
-          "upstreamPath": "skills/engineering/retro/SKILL.md"
-        },
-        {
           "name": "wizard",
           "upstreamPath": "skills/engineering/wizard/SKILL.md"
         },
         {
-          "name": "grill-me",
-          "upstreamPath": "skills/productivity/grill-me/SKILL.md"
-        },
-        {
           "name": "handoff",
           "upstreamPath": "skills/productivity/handoff/SKILL.md"
-        },
-        {
-          "name": "teach",
-          "upstreamPath": "skills/productivity/teach/SKILL.md"
-        },
-        {
-          "name": "to-questionnaire",
-          "upstreamPath": "skills/productivity/to-questionnaire/SKILL.md"
-        },
-        {
-          "name": "wait-what",
-          "upstreamPath": "skills/productivity/wait-what/SKILL.md"
         },
         {
           "name": "writing-for-agents",
@@ -149,10 +82,7 @@
         },
         {
           "name": "coding-standards",
-          "upstreamPath": "coding-standards/SKILL.md",
-          "frontmatterOverrides": {
-            "disable-model-invocation": true
-          }
+          "upstreamPath": "coding-standards/SKILL.md"
         }
       ]
     },

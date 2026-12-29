@@ -3,7 +3,7 @@ This repository contains skills vendored from third-party projects.
 ------------------------------------------------------------------------
 mattpocock/skills  —  https://github.com/mattpocock/skills
 License: MIT  (© 2026 Matt Pocock)
-Vendored under: skills/  (the 24 skills listed in vendor-manifest.json)
+Vendored under: skills/  (the 9 skills listed in vendor-manifest.json)
 Also adapted locally: skills/grilling/
 Full license text: skills/LICENSE-mattpocock
 Pinned commit & per-skill provenance: vendor-manifest.json

@@ -21,10 +21,10 @@ are recorded in `vendor-manifest.json`; the process below generalizes to any sou
 
 ## What is vendored
 
-For `mattpocock/skills`, the set is defined by the upstream plugin manifest
+For `mattpocock/skills`, we choose from the upstream plugin manifest
 (`.claude-plugin/plugin.json` → `skills[]`), which is Matt's curated, shipped list —
-currently 27 skills (`engineering` + `productivity`), of which we vendor 25 and
-maintain `grilling` and `research` locally. We deliberately **exclude**
+currently 27 skills (`engineering` + `productivity`). We vendor 9, maintain `grilling`
+and `research` locally, and dropped 16 we rarely or never used (see `SKILL-INDEX.md`). We deliberately **exclude**
 `in-progress/`, `deprecated/`, `personal/`, and `misc/` — they're experimental or
 Matt-specific.
 
@@ -48,18 +48,19 @@ each came from upstream.
    git clone https://github.com/mattpocock/skills.git repos/mattpocock-skills
    cd repos/mattpocock-skills && git checkout <ref>   # or leave on main
    ```
-2. **Re-derive the shipped set** from the upstream manifest, so we track Matt's curation
-   rather than a hardcoded list:
+2. **List the shipped set** from the upstream manifest, to spot additions, removals and
+   renames. Sync only the skills in `vendor-manifest.json`:
    ```sh
    node -e "require('./.claude-plugin/plugin.json').skills.forEach(s=>console.log(s.replace(/^\.\//,'')))"
    ```
-3. **Flatten each shipped skill** into `skills/<name>/`, replacing the existing copy
+3. **Flatten each skill we carry** into `skills/<name>/`, replacing the existing copy
    wholesale (`rm -rf` then `cp -R`) so upstream deletions inside a skill are reflected:
    ```
    repos/.../skills/engineering/code-review/  ->  skills/code-review/
    ```
 4. **Reconcile the set** against the previous manifest:
-   - **Added** upstream → appears as a new `skills/<name>/`.
+   - **Added** upstream → don't copy it automatically; report it and let the user choose.
+   - **Dropped by us** (listed in `SKILL-INDEX.md`) → don't bring it back unless asked.
    - **Removed** upstream (dropped from `plugin.json`) → delete our `skills/<name>/`
      **unless we've adopted it** (then leave it and mark it adopted).
    - **Renamed** upstream → treat as remove + add; the slash command changes with the
@@ -118,8 +119,8 @@ hence the flatten step. Full install steps live in `dotfiles/INSTALL.md`.
 ## Checklist for a sync PR
 
 - [ ] Cloned upstream at a known ref (scratch/gitignored)
-- [ ] Re-derived the shipped set from upstream `plugin.json`
-- [ ] Flattened + replaced each skill wholesale
+- [ ] Compared our set with upstream `plugin.json`; reported new skills, restored no dropped ones
+- [ ] Flattened + replaced each skill we carry wholesale
 - [ ] Reconciled added / removed / renamed skills (respected adopted skills)
 - [ ] Read the diff
 - [ ] Updated `vendor-manifest.json` (commit, date, skill list) + the vendor license

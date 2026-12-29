@@ -15,6 +15,7 @@ This file only describes them: none of these skills are installed, and none are 
 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | Apache-2.0 | 1 | `skills/herdr/` | `b99002a` (v0.9.0) |
 | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) | MIT | 46 | `skills/<name>/` | `d68d80a` |
 | [elithrar/dotfiles](https://github.com/elithrar/dotfiles) | MIT | 1 | `.agents/skills/wow-addon-development/` | `eb4f994` |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 16 | `skills/engineering/<name>/`, `skills/productivity/<name>/` | `61703f8` |
 
 To bring one in, follow [VENDORING.md](./VENDORING.md). Older copies are also in this
 repo's git history (`git log --diff-filter=D --oneline -- skills/<name>`).
@@ -90,3 +91,27 @@ performance and ownership, profiles and transfer, UI and settings, and validatio
 | Skill | What it does |
 |---|---|
 | `wow-addon-development` | Build, improve, debug, port, or review World of Warcraft Retail and official Forever add-ons. Use for addon Lua/XML, packaging, settings, persistence, performance, and in-game UI. Not for gameplay advice, addon recommendations, or WoW-themed websites. |
+
+## mattpocock/skills
+
+Dropped on 2026-12-29 because we rarely or never used them. We still vendor other skills
+from this source. `bro` covers `wait-what`, and `grilling` covers `grill-me`.
+
+| Skill | What it does |
+|---|---|
+| `ask-matt` | Ask which skill or flow fits your situation. A router over the skills in this repo. |
+| `grill-me` | A relentless interview to sharpen a plan or design. |
+| `grill-with-docs` | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
+| `implement-spec` | Implement the result of /to-spec and /to-tickets in code. |
+| `implement` | Implement a piece of work based on a spec or set of tickets. |
+| `improve-codebase-architecture` | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
+| `pr` | Use when writing a PR body. |
+| `retro` | Conduct a retrospective on a coding session. |
+| `setup-matt-pocock-skills` | Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills. |
+| `teach` | Teach the user a new skill or concept, within this workspace. |
+| `to-questionnaire` | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. |
+| `to-spec` | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed. |
+| `to-tickets` | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker). |
+| `triage` | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs. |
+| `wait-what` | Stop. That last message did not land: re-pitch it. |
+| `wayfinder` | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear. |
